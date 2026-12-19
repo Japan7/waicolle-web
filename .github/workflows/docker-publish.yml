@@ -38,7 +38,7 @@ jobs:
       - run: npm ci
 
       - run: |
-          wget ${{ vars.NANAPI_OPENAPI }}
+          curl -o openapi.json ${{ vars.NANAPI_OPENAPI }}
           npm run codegen -- openapi.json
 
       - name: Prepare

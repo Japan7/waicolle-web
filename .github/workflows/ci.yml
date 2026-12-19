@@ -19,6 +19,6 @@ jobs:
           node-version-file: .nvmrc
       - run: npm ci
       - run: |
-          wget ${{ vars.NANAPI_OPENAPI }}
+          curl -o openapi.json ${{ vars.NANAPI_OPENAPI }}
           npm run codegen -- openapi.json
       - run: npm run typecheck
