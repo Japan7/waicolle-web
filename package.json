@@ -32,7 +32,7 @@
     "openapi-fetch": "0.17.0",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
-    "vue": "3.5.47",
+    "vue": "3.5.48",
     "vue-tsc": "3.4.3"
   },
   "overrides": {
