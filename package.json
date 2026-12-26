@@ -33,7 +33,7 @@
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3",
     "vue": "3.5.48",
-    "vue-tsc": "3.4.3"
+    "vue-tsc": "3.4.4"
   },
   "overrides": {
     "@vue/apollo-composable": {
